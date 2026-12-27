@@ -1,0 +1,1 @@
+Tracks GPG signing key expiry dates for invoice PDFs from JSON lines with zero external deps, formatting output as a markdown table.
